@@ -1,10 +1,8 @@
 # Multiclass Annotation of Soil X-ray CT images
 
-I developed a workflow to prepare 3D soil X-ray CT images and manually label
-soil features in napari. The workflow starts with an initial soil mask and end with
-an editable TIFF label stack that can be saved and reopened. This serves as the
-ground-truth data for nnU-Net segmentation
-
+I developed a workflow to prepare 3D soil X-ray CT images and manually label soil features in napari. 
+The workflow starts with an initial soil mask and end with an editable TIFF label stack that can be saved and reopened. 
+This serves as the ground-truth data for nnU-Net segmentation
 
 ## Project Workflow
 
@@ -17,11 +15,10 @@ The current workflow focuses on preparing soil X-ray CT images and creating mult
 
 Existing annotations are loaded directly without repeating the threshold selection.
 
-The next phase will involve preparing the annotated images for nnU-Net training, prediction, and evaluation using class-wise Dice scores.
 
 ## Repository Structure
 
-- `paper/` – project proposal and later manuscript files
+- `paper/` – original project proposal, course paper draft, and class reflections
 - `soilct_segmentation/` – Python code for the project
 - `environment.yml` – software environment information
 - `pyproject.toml` – Python project configuration
@@ -37,8 +34,8 @@ The next phase will involve preparing the annotated images for nnU-Net training,
 Clone the project from GitHub and navigate to the repository directory.
 
 ```bash
-git clone https://github.com/Goutham1676/Multiclass-Soil-X-ray-CT-Segmentation-Using-nnU-Net.git
-cd Multiclass-Soil-X-ray-CT-Segmentation-Using-nnU-Net
+git clone https://github.com/Goutham1676/Multiclass-Soil-X-ray-CT-Annotation.git
+cd Multiclass-Soil-X-ray-CT-Annotation
 ```
 
 ### 2. Create the Conda environment
@@ -95,7 +92,7 @@ Annotations are saved as 3D TIFF files in `soilct_segmentation/Annotations/` and
 
 - Initial matrix labels are based on intensity thresholds and require manual review.
 
-- Workflow validation currently covers the input CT stack. nnU-Net training, prediction, and segmentation accuracy have not yet been evaluated.
+- The bundled example is a 16-slice CT stack with annotations on one slice.
 
 
 ## Current Status
@@ -145,11 +142,10 @@ All 11 tests passed using `make test`, and Ruff reported no issues. The main wor
 
 ## Next Steps
 
-The next phase will focus on:
-
-- completing and reviewing representative multiclass annotations
-- finalizing and preparation of CT images and labels in nnU-Net format
-- training and evaluating the multiclass segmentation model
+The next step is to annotate and review more representative soil CT samples.
+Future work will convert the CT images and their labels to nnU-Net format,
+train a multiclass segmentation model, and evaluate its performance on
+soil CT samples held out from training.
 
 ## Related Work
 
