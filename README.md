@@ -1,11 +1,10 @@
-# Multiclass Soil X-ray CT Segmentation Using nnU-Net
+# Multiclass Annotation of Soil X-ray CT images
 
-This project focuses on multiclass segmentation of soil X-ray CT images using
-nnU-Net. The classes of interest are soil matrix, stones, organic matter,
-roots, biopores, and other pores.
+I developed a workflow to prepare 3D soil X-ray CT images and manually label
+soil features in napari. The workflow starts with an initial soil mask and end with
+an editable TIFF label stack that can be saved and reopened. This serves as the
+ground-truth data for nnU-Net segmentation
 
-The goal is to build a workflow that starts with manual annotation of ground
-truth labels and continues through nnU-Net training, prediction, and evaluation.
 
 ## Project Workflow
 
