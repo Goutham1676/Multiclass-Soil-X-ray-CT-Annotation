@@ -6,11 +6,11 @@ help:
 	@echo "lint  - Check Python code with Ruff"
 
 init:
-	conda env create --prefix=./.conda -f environment.yml
+	conda env create --prefix=./.envs -f environment.yml
 
 test:
 	python -m pytest
 
-lint:
+link:
 	ruff check soilct_segmentation
     

@@ -44,7 +44,7 @@ Make sure Conda is installed. If not, download and install [Miniforge3](https://
 Create the environment using the provided `environment.yml` file.
 
 ```bash
-conda env create -f environment.yml
+conda env create --prefix=./.envs -f environment.yml
 conda activate soilct
 ```
 

@@ -12,7 +12,8 @@ dependencies:
   - tifffile
   - jupyterlab
   - napari
-  - pyqt
+  - pyqt6>6.7.0
+  - pyside6>=6.7.0
   - pytest
   - make
   - ruff
