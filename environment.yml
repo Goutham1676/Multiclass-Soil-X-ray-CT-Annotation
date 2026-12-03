@@ -19,6 +19,5 @@ dependencies:
   - ruff
   - ipympl=0.10.0
   - ipywidgets=8.1.9
-  - ipykernel=3.0.17
   - jupyterlab_widgets=3.0.17
   - nibabel
