@@ -45,7 +45,7 @@ Create the environment using the provided `environment.yml` file.
 
 ```bash
 conda env create --prefix=./.envs -f environment.yml
-conda activate soilct
+conda activate .\.envs
 ```
 
 The environment includes the Python dependencies required for preprocessing, annotation, and testing.
