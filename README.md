@@ -50,6 +50,16 @@ conda activate soilct
 
 The environment includes the Python dependencies required for preprocessing, annotation, and testing.
 
+#### Update an existing Conda environment
+
+If new dependencies are added to `environment.yml` or if you encounter any dependency related issues, update the existing Conda environment from the repository root.
+
+```bash
+conda env update -n soilct -f environment.yml
+```
+
+Restart the Jupyter kernel after updating the environment.
+
 ### 3. Check the environment
 
 From the repository root, run:
@@ -97,47 +107,9 @@ Annotations are saved as 3D TIFF files in `soilct_segmentation/Annotations/` and
 
 ## Current Status
 
-### Milestone 1
+The project provides a working workflow for preprocessing 3D soil X-ray CT images, selecting initial soil matrix thresholds, and manually annotating multiple soil features in Napari. The annotations can be saved and reopened for continued editing.
 
-Milestone 1 established:
-
-- the initial GitHub repository
-- the project proposal
-- the planned project workflow
-- the initial software environment
-- the initial repository structure
-
-### Milestone 2
-
-Milestone 2 established the initial working environment for soil X-ray CT segmentation and annotation. The main outcomes are:
-
-- created the preprocessing environment for loading, inspecting, and normalizing a subset of 3D soil X-ray CT images
-- developed an initial segmentation workflow using Otsu thresholding with user-adjustable thresholds
-- integrated a Napari-based interface for multiclass annotation and manual refinement
-- added support for saving and reloading annotation volumes for continued editing
-- organized the workflow into reusable Python modules with a simplified notebook interface
-- added basic automated tests and validated the workflow through GitHub Actions
-
-### Milestone 3
-
-For this milestone, I added tests to check that the required libraries can be imported. All 11 tests passed using both pytest and `make test`. 
-I also checked that edits made in Napari were saved and still present after reopening the annotation. 
-Instructions for running the tests and the current assumptions and limitations are included above.
-These results will support the testing and software quality discussion in the final report.
-
-### Milestone 4
-
-For this milestone, I updated the README with setup instructions, annotation steps, and input and output details. I also reviewed the Python docstrings and notebook documentation.
-
-All 11 tests passed using make check, and Ruff found no issues.
-
-These updates will help others run the workflow and document the methods in the final JOSS-style paper.
-
-### Milestone 5
-
-For this milestone, I focused on making the annotation workflow easier for others to set up and reproduce. I updated the README with instructions for installing the environment, running the annotation notebook, and checking the project using the Makefile.
-
-All 11 tests passed using `make test`, and Ruff reported no issues. The main workflow can be run through JupyterLab, with Napari used for viewing and editing annotations.
+The workflow is organized into reusable Python modules and a Jupyter notebook, with documented setup instructions and automated testing. During validation, all 11 tests passed, Ruff reported no issues, and manual annotation edits were successfully saved and reopened. Automated testing was also performed through GitHub Actions.
 
 
 ## Next Steps
@@ -150,9 +122,6 @@ soil CT samples held out from training.
 ## Related Work
 
 The [nnUNet4SoilXrayCT repository](https://github.com/MaxPhal/nnUNet4SoilXrayCT)
-provides an example of using nnU-Net for soil X-ray CT segmentation and will be
-used as a reference during this project.
+provides an example of using nnU-Net for soil X-ray CT segmentation and will be used as a reference during this project.
 
-The goal here is not to completely reproduce that work, but to apply and
-evaluate the workflow using the current dataset with a different set of
-segmentation classes.
+The goal here is not to completely reproduce that work, but to apply and evaluate the workflow using the current dataset with a different set of segmentation classes.
