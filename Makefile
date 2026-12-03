@@ -11,6 +11,6 @@ init:
 test:
 	python -m pytest
 
-link:
+lint:
 	ruff check soilct_segmentation
     

@@ -7,16 +7,18 @@ channels:
 dependencies:
   - python=3.11
   - numpy
-  - matplotlib
+  - matplotlib=3.11.2
   - scikit-image
   - tifffile
-  - jupyterlab
+  - jupyterlab=4.6.6
   - napari
   - pyqt6>6.7.0
   - pyside6>=6.7.0
   - pytest
   - make
   - ruff
-  - ipympl
-  - ipywidgets
+  - ipympl=0.10.0
+  - ipywidgets=8.1.9
+  - ipykernel=3.0.17
+  - jupyterlab_widgets=3.0.17
   - nibabel
