@@ -1,8 +1,6 @@
 # Multiclass Annotation of Soil X-ray CT images
 
-I developed a workflow to prepare 3D soil X-ray CT images and manually label soil features in napari. 
-The workflow starts with an initial soil mask and end with an editable TIFF label stack that can be saved and reopened. 
-This serves as the ground-truth data for nnU-Net segmentation
+I developed a workflow to prepare 3D soil X-ray CT images and manually label soil features in napari. The workflow starts with an initial soil mask and end with an editable TIFF label stack that can be saved and reopened. This serves as the ground-truth data for nnU-Net segmentation
 
 ## Project Workflow
 
@@ -18,7 +16,10 @@ Existing annotations are loaded directly without repeating the threshold selecti
 
 ## Repository Structure
 
-- `paper/` – original project proposal, course paper draft, and class reflections
+- `paper/` – original project proposal, course paper, and class reflections
+    - [JOSS style paper](paper/paper.md) and [bibliography](paper/paper.bib)
+    - [Original project proposal](paper/proposal.md)
+    - [Course reflections](paper/Coures_reflections.md)
 - `soilct_segmentation/` – Python code for the project
 - `environment.yml` – software environment information
 - `pyproject.toml` – Python project configuration
@@ -55,7 +56,7 @@ The environment includes the Python dependencies required for preprocessing, ann
 If new dependencies are added to `environment.yml` or if you encounter any dependency related issues, update the existing Conda environment from the repository root.
 
 ```bash
-conda env update -n soilct -f environment.yml
+conda env update --prefix=./.envs -f environment.yml
 ```
 
 Restart the Jupyter kernel after updating the environment.

@@ -52,7 +52,7 @@ December
 
 ## Methods and Workflow
 
-The project will use soil X-ray CT images as the input data. Ground truth labels will be created in napari for soil matrix, stones, organic matter, roots, biopores, and other pores. The annotations will be manually reviewed against CT images and saved as TIFF stacks.
+The project will use soil X-ray µµCT images as the input data. Ground truth labels will be created in napari for soil matrix, stones, organic matter, roots, biopores, and other pores. The annotations will be manually reviewed against CT images and saved as TIFF stacks.
 
 The basic workflow will be:
 
@@ -72,6 +72,6 @@ The 3D CT images are also large, so manual annotation may take considerable time
 
 ## Expected Outcomes
 
-By the end of the semester, I expect to have a working workflow for preparing soil X-ray CT images, creating multiclass annotations in napari, and saving the labels as TIFF stacks.
+By the end of the semester, I expect to have a working workflow for preparing soil X-ray µCT images, creating multiclass annotations in napari, and saving the labels as TIFF stacks.
 
 I will consider the workflow successful if a user can follow the notebook with the example CT stack, edit and save the labels, and confirm that the edits are still there when the labels are reopened.
