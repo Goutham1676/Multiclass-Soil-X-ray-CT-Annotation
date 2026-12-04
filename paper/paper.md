@@ -51,7 +51,6 @@ I used OpenAI ChatGPT and MSU Copilot to help me correct the Python code when I 
 
 I thank Dr. Dirk Colbry for all the guidance and suggestions on improving the Python workflow. I also thank my colleagues for reviewing the code.
 
-# References
 
 # References
 
