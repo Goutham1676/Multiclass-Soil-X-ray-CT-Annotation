@@ -19,7 +19,7 @@ Existing annotations are loaded directly without repeating the threshold selecti
 - `paper/` – original project proposal, course paper, and class reflections
     - [JOSS style paper](paper/paper.md) and [bibliography](paper/paper.bib)
     - [Original project proposal](paper/proposal.md)
-    - [Course reflections](paper/Coures_reflections.md)
+    - [Course reflections](paper/Course_reflections.md)
 - `soilct_segmentation/` – Python code for the project
 - `environment.yml` – software environment information
 - `pyproject.toml` – Python project configuration
