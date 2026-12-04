@@ -6,7 +6,6 @@ authors:
 affiliations:
   - name: Michigan State University
     index: 1
-bibliography: paper.bib
 ---
 
 # Summary
